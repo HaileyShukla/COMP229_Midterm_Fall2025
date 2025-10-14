@@ -1,0 +1,13 @@
+{
+  "name": "midterm-api-hs",
+  "version": "1.0.0",
+  "description": "COMP229 Midterm API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "HS",
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
